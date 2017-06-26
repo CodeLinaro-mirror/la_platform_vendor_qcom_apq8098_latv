@@ -79,6 +79,14 @@ PRODUCT_MODEL := apq8098_latv for arm64
 # Enable features in video HAL that can compile only on this platform
 TARGET_USES_MEDIA_EXTENSIONS := true
 
+#HDMI lib
+PRODUCT_PACKAGES += hdmi_cec.apq8098_latv
+PRODUCT_PACKAGES += android.hardware.tv.cec@1.0-impl
+PRODUCT_PACKAGES += android.hardware.tv.cec@1.0-service
+
+PRODUCT_COPY_FILES += \
+frameworks/native/data/etc/android.hardware.hdmi.cec.xml:system/etc/permissions/android.hardware.hdmi.cec.xml
+PRODUCT_PROPERTY_OVERRIDES += ro.hdmi.device_type=4;
 # WLAN chipset
 WLAN_CHIPSET := qca_cld3
 
