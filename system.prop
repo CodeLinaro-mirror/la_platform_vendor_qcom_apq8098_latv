@@ -162,3 +162,8 @@ persist.debug.coresight.config=stm-events
 
 #Disable face beautification
 persist.ts.rtmakeup=false
+
+#vpp
+vendor.media.vpp.default.config=true
+media.vpp.enable=true
+vendor.media.vpp.loglevel=7
