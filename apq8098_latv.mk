@@ -84,7 +84,7 @@ PRODUCT_PACKAGES += hdmi_cec.apq8098_latv
 PRODUCT_PACKAGES += android.hardware.tv.cec@1.0-impl
 PRODUCT_PACKAGES += android.hardware.tv.cec@1.0-service
 
-#PRODUCT_COPY_FILES += \
+PRODUCT_COPY_FILES += \
 frameworks/native/data/etc/android.hardware.hdmi.cec.xml:system/etc/permissions/android.hardware.hdmi.cec.xml
 PRODUCT_PROPERTY_OVERRIDES += ro.hdmi.device_type=4;
 # WLAN chipset
