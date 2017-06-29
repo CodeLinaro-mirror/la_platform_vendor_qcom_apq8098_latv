@@ -167,3 +167,6 @@ persist.ts.rtmakeup=false
 vendor.media.vpp.default.config=true
 media.vpp.enable=true
 vendor.media.vpp.loglevel=7
+
+#TV density
+ro.sf.lcd_density=320
