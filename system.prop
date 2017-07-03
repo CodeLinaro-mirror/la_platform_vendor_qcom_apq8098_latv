@@ -127,9 +127,6 @@ ro.hwui.text_small_cache_height=1024
 ro.hwui.text_large_cache_width=2048
 ro.hwui.text_large_cache_height=1024
 
-# enable navigation bar
-qemu.hw.mainkeys=0
-
 #property to enable VDS WFD solution
 persist.hwc.enable_vds=1
 
@@ -162,3 +159,11 @@ persist.debug.coresight.config=stm-events
 
 #Disable face beautification
 persist.ts.rtmakeup=false
+
+#TV density
+ro.sf.lcd_density=320
+
+#vpp
+vendor.media.vpp.default.config=true
+media.vpp.enable=true
+vendor.media.vpp.loglevel=7
