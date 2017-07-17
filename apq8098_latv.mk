@@ -235,6 +235,10 @@ PRODUCT_PACKAGES += \
 	wificond \
 	wifilogd
 
+#for ethernet
+PRODUCT_PACKAGES += \
+        dhcpcd-6.8.2
+
 ifeq ($(ENABLE_AB), true)
 #A/B related packages
 PRODUCT_PACKAGES += update_engine \

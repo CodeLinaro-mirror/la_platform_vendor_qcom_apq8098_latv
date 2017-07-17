@@ -134,6 +134,9 @@ TARGET_COMPILE_WITH_MSM_KERNEL := true
 #Enable PD locater/notifier
 TARGET_PD_SERVICE_ENABLED := true
 
+#Enable ethernet alx driver
+BOARD_HAS_ATH_ETH_ALX := true
+
 # Enable dex pre-opt to speed up initial boot
 ifeq ($(HOST_OS),linux)
     ifeq ($(WITH_DEXPREOPT),)
