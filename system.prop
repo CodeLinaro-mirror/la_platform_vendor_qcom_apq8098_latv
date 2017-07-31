@@ -167,3 +167,6 @@ ro.sf.lcd_density=320
 vendor.media.vpp.default.config=true
 media.vpp.enable=true
 vendor.media.vpp.loglevel=7
+
+# Property for Netflix
+ro.nrdp.validation=ninja_4
