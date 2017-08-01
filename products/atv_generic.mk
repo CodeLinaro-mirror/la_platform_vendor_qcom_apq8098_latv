@@ -40,5 +40,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.ethernet.xml:system/etc/permissions/android.hardware.ethernet.xml \
     frameworks/av/media/libstagefright/data/media_codecs_google_tv.xml:system/etc/media_codecs_google_tv.xml
-   
+
+# Netflix permission
+PRODUCT_COPY_FILES += \
+    device/qcom/apq8098_latv/permissions/nrdp.modelgroup.xml:system/etc/permissions/nrdp.modelgroup.xml
+
 $(call inherit-product, device/qcom/apq8098_latv/products/atv_base.mk)
