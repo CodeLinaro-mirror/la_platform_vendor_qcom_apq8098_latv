@@ -300,4 +300,8 @@ PRODUCT_PROPERTY_OVERRIDES += rild.libpath=/system/vendor/lib64/libril-qc-qmi-1.
 KERNEL_MODULES_INSTALL := system
 KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
 
+#clock recovery
+PRODUCT_PACKAGES += gsTest \
+			libfrontend
+
 $(call inherit-product, device/qcom/apq8098_latv/products/atv_generic.mk)
