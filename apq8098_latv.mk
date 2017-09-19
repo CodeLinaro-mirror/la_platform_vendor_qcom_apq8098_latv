@@ -1,9 +1,6 @@
 TARGET_USES_AOSP := true
 TARGET_USES_QCOM_BSP := false
-
-ifneq ($(TARGET_USES_AOSP),true)
 DEVICE_PACKAGE_OVERLAYS := device/qcom/apq8098_latv/overlay
-endif
 
 TARGET_USES_AOSP_FOR_AUDIO := false
 TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
@@ -186,6 +183,11 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.0-service \
     vendor.display.color@1.0-impl
 
+# Android_net
+PRODUCT_PACKAGES += \
+    libandroid_net \
+    libandroid_net_32
+
 # Vibrator
 PRODUCT_PACKAGES += \
     android.hardware.vibrator@1.0-impl \
@@ -297,5 +299,18 @@ PRODUCT_PACKAGES += android.hardware.gatekeeper@1.0-impl \
 endif
 
 PRODUCT_PROPERTY_OVERRIDES += rild.libpath=/system/vendor/lib64/libril-qc-qmi-1.so
+
+# Kernel modules install path
+# Change to dlkm when dlkm feature is fully enabled
+KERNEL_MODULES_INSTALL := system
+KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
+
+#Thermal
+PRODUCT_PACKAGES += android.hardware.thermal@1.0-impl \
+                    android.hardware.thermal@1.0-service
+
+#clock recovery
+PRODUCT_PACKAGES += gsTest \
+			libfrontend
 
 $(call inherit-product, device/qcom/apq8098_latv/products/atv_generic.mk)
