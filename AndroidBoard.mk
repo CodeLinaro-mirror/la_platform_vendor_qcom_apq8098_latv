@@ -19,7 +19,8 @@ endif
 # Compile Linux Kernel
 #----------------------------------------------------------------------
 ifeq ($(KERNEL_DEFCONFIG),)
-    KERNEL_DEFCONFIG := msmcortex_defconfig
+#    KERNEL_DEFCONFIG := msmcortex_defconfig
+    KERNEL_DEFCONFIG := msmcortex-perf_defconfig
 endif
 
 ifeq ($(TARGET_KERNEL_SOURCE),)
@@ -62,9 +63,9 @@ LOCAL_MODULE       := fstab.qcom
 LOCAL_MODULE_TAGS  := optional eng
 LOCAL_MODULE_CLASS := ETC
 ifeq ($(ENABLE_AB), true)
-LOCAL_SRC_FILES    := fstab_AB_variant.qcom
+LOCAL_SRC_FILES    := fstab_AB_variant.qti
 else
-LOCAL_SRC_FILES    := fstab_non_AB_variant.qcom
+LOCAL_SRC_FILES    := fstab_non_AB_variant.qti
 endif
 LOCAL_MODULE_PATH  := $(TARGET_OUT_VENDOR_ETC)
 include $(BUILD_PREBUILT)
@@ -124,6 +125,9 @@ ln -sf /vendor/etc/wifi/WCNSS_qcom_cfg.ini \
 $(TARGET_OUT_VENDOR)/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini)
 
 endif
+
+#Create dsp directory
+$(shell mkdir -p $(TARGET_OUT_VENDOR)/lib/dsp)
 
 # Create symbolic links for msadp
 $(shell  mkdir -p $(TARGET_OUT_VENDOR)/firmware; \
