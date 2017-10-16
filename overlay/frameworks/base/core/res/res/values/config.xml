@@ -58,4 +58,6 @@
     <!-- Package of the unbundled tv remote service which can connect to tv remote provider -->
     <string translatable="false" name="config_tvRemoteServicePackage">com.google.android.tv.remote.service</string>
 
+    <!-- Regex of Ethernet ifaces -->
+    <string translatable="false" name="config_ethernet_iface_regex">eth0</string>
 </resources>
