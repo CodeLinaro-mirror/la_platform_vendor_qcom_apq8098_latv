@@ -68,7 +68,6 @@ PRODUCT_COPY_FILES += device/qcom/apq8098_latv/whitelistedapps.xml:system/etc/wh
 #Neflix video certification packages
 PRODUCT_PROPERTY_OVERRIDES += \
                     ro.nrdp.modelgroup=MOBv3 \
-                    ro.product.manufacturer=Qualcomm \
                     ro.product.model=MOBv3
 
 # Property for Netflix
