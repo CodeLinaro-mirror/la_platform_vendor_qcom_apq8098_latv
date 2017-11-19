@@ -65,6 +65,15 @@ PRODUCT_COPY_FILES += device/qcom/apq8098_latv/whitelistedapps.xml:system/etc/wh
 #QTIC flag
 -include $(QCPATH)/common/config/qtic-config.mk
 
+#Neflix video certification packages
+PRODUCT_PROPERTY_OVERRIDES += \
+                    ro.nrdp.modelgroup=MOBv3 \
+                    ro.product.model=MOBv3
+
+# Property for Netflix
+PRODUCT_PROPERTY_OVERRIDES += \
+                    ro.nrdp.validation=ninja_4
+
 # Add soft home, back and multitask keys
 PRODUCT_PROPERTY_OVERRIDES += \
     qemu.hw.mainkeys=0
