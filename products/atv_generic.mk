@@ -18,12 +18,26 @@ PRODUCT_PACKAGES := \
     TelephonyProvider \
     rild
 
-# packages in packages/apps/TV/
+ifeq ($(USE_QTI_TV_APP), true)
+# packages in custom LiveTv
+PRODUCT_PACKAGES += \
+    LiveTvQti \
+    icu4j-usbtuner-qti \
+    tv-common-qti \
+    libtunertvinputqti_jni \
+    libminijail_jni
+# Custom exoplayer library
+PRODUCT_PACKAGES += \
+    lib-exoplayer-qti \
+    lib-exoplayer-v2-qti
+else
+# packages in default LiveTv
 PRODUCT_PACKAGES += \
     LiveTv \
     icu4j-usbtuner \
     tv-common \
     libtunertvinput_jni
+endif # USE_QTI_TV_APP
 
 # Put en_US first in the list, so make it default.
 PRODUCT_LOCALES := en_US

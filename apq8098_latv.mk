@@ -323,3 +323,6 @@ PRODUCT_PACKAGES += gsTest \
 			libfrontend
 
 $(call inherit-product, device/qcom/apq8098_latv/products/atv_generic.mk)
+
+# Use QTI LiveTv app instead of default LiveTv app
+USE_QTI_TV_APP := true
